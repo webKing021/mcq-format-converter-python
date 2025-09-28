@@ -1,0 +1,104 @@
+Q1. What is the primary purpose of data visualization? 
+A. To store data in a structured format 
+B. To manipulate data for analysis 
+C. To present data visually for easier understanding 
+D. To clean and preprocess data
+
+Q2. Which of the following types of charts is best suited for showing trends over time? A. Pie chart B. Bar chart C. Line chart D. Scatter plot
+
+Q3. What does a heat map primarily visualize? A. Correlations between variables B. Geographic data C. Categorical data distribution D. Hierarchical relationships
+
+Q4. Which visualization is most effective for comparing proportions of a whole? A. Line chart B. Pie chart C. Histogram D. Scatter plot
+
+Q5. In a box plot, what does the box represent? A. The median and interquartile range B. The mean and standard deviation C. The range of the data D. The minimum and maximum values
+
+Q6. Which type of chart is used to show the relationship between two continuous variables? A. Histogram B. Scatter plot C. Bar chart D. Line chart
+
+Q7. What is the purpose of a bubble chart in data visualization? A. To show hierarchical relationships B. To represent trends over time C. To compare values across categories D. To display three dimensions of data
+
+Q8. Which visualization is suitable for displaying the distribution of a single numerical variable? A. Scatter plot B. Box plot C. Histogram D. Line chart
+
+Q9. What does the term “data storytelling” refer to in data visualization? A. Presenting data in a visually appealing format B. Using data to create compelling narratives C. Analyzing data using statistical methods D. Cleaning and preprocessing data
+
+Q10. Which visualization technique is effective for showing the ranking or ordering of data categories? A. Bubble chart B. Bar chart C. Heat map D. Line chart
+
+Q11. What is the purpose of adding annotations in data visualizations? A. To highlight outliers in the data B. To provide explanations or additional context C. To adjust the scales of the axes D. To change the colors of the data points
+
+Q12. Which visualization technique is best for comparing two or more sets of data simultaneously? A. Histogram B. Scatter plot matrix C. Pie chart D. Line chart
+
+Q13. What does the term “color encoding” refer to in data visualization? A. Assigning colors to data points based on categories B. Converting data into color formats C. Adding shades to a chart D. Adjusting the contrast of a visualization
+
+Q14. Which visualization type is effective for displaying the distribution of a numerical variable across different categories? A. Scatter plot B. Box plot C. Histogram D. Bar chart
+
+Q15. What is the primary advantage of using interactive data visualizations? A. They require less processing power B. They can provide deeper insights through exploration C. They are easier to print and share D. They are more suitable for small datasets
+
+Q16. Which visualization technique is used to represent hierarchical data as a series of concentric circles? A. Sankey diagram B. Radar chart C. Tree map D. Sunburst chart
+
+Q17. In a radar chart, what does each axis represent? A. Different data categories B. Numerical values C. Time intervals D. Degrees of a circle
+
+Q18. Which type of chart is commonly used to visualize part-to-whole relationships? A. Line chart B. Histogram C. Pie chart D. Bubble chart
+
+Q19. What is the purpose of using small multiples in data visualization? A. To compare different datasets side by side B. To show trends over time C. To highlight outliers in the data D. To provide detailed views of subsets of data
+
+Q20. Which visualization technique is useful for showing the correlation between two variables along with their individual distributions? A. Scatter plot matrix B. Heat map C. Bar chart D. Bubble chart
+
+Q21. What is the primary function of a choropleth map? A. Showing hierarchical relationships B. Displaying geographic data C. Comparing proportions of a whole D. Representing trends over time
+
+Q22. Which visualization technique is suitable for displaying the frequency distribution of categorical data? A. Scatter plot B. Histogram C. Box plot D. Bar chart
+
+Q23. What does the term “data-driven storytelling” emphasize in data visualization? A. Using data to create compelling narratives B. Presenting data in a visually appealing format C. Analyzing data using statistical methods D. Cleaning and preprocessing data
+
+Q24. Which visualization technique is best for visualizing relationships among multiple variables simultaneously? A. Scatter plot B. Box plot C. Parallel coordinates plot D. Line chart
+
+Q25. What is the primary advantage of using a logarithmic scale in data visualization? A. It simplifies data processing B. It enhances visual clarity for large data ranges C. It reduces the need for color encoding D. It allows for interactive exploration
+
+Q26. Which type of chart is best suited for visualizing the distribution of a continuous variable? A. Pie chart B. Histogram C. Line chart D. Bubble chart
+
+Q27. What does a Sankey diagram primarily visualize? A. Part-to-whole relationships B. Hierarchical relationships C. Flow or direction of data D. Geographic data distribution
+
+Q28. Which visualization technique is effective for showing the spread and skewness of a numerical variable? A. Box plot B. Bar chart C. Pie chart D. Radar chart
+
+Q29. What is the primary purpose of using a treemap? A. To compare proportions of a whole B. To visualize geographic data C. To show hierarchical relationships D. To display trends over time
+
+Q30. Which visualization technique is best for comparing individual data points against each other? A. Heat map B. Scatter plot C. Line chart D. Bar chart
+
+Q31. What does the term “visual encoding” refer to in data visualization? A. Adding annotations to clarify data points B. Using colors, shapes, and sizes to represent data C. Grouping data into categories D. Converting data into visual formats
+
+Q32. Which visualization type is suitable for displaying the relationship between three variables? A. Bubble chart B. Line chart C. Histogram D. Bar chart
+
+Q33. What is the primary advantage of using a stacked area chart? A. It shows individual data points clearly B. It emphasizes the trend over time C. It displays part-to-whole relationships D. It compares multiple datasets side by side
+
+Q34. Which visualization technique is useful for detecting outliers in a dataset? A. Box plot B. Pie chart C. Line chart D. Bar chart
+
+Q35. What is the primary function of a word cloud in data visualization? A. To compare proportions of a whole B. To display hierarchical relationships C. To visualize geographic data D. To highlight important terms based on frequency
+
+Q36. Which visualization technique is best for showing changes over time and comparing multiple categories? A. Heat map B. Line chart C. Scatter plot D. Bar chart
+
+Q37. What does the term “geospatial visualization” refer to in data visualization? A. Visualizing data that changes over time B. Visualizing geographic data and relationships C. Comparing data across multiple categories D. Using color encoding to represent data
+
+Q38. Which type of chart is most effective for displaying the distribution of a numerical variable with outliers? A. Box plot B. Histogram C. Line chart D. Bar chart
+
+Q39. What does the term “interactive visualization” mean in data visualization? A. Presenting data using animations B. Allowing users to manipulate and explore data C. Using advanced statistical methods to visualize data D. Automatically updating visualizations based on new data
+
+Q40. Which visualization technique is used to represent hierarchical data using rectangles within rectangles? A. Tree map B. Sankey diagram C. Sunburst chart D. Radar chart
+
+Q41. What is the primary advantage of using a scatter plot matrix? A. It compares the distribution of a variable across categories B. It visualizes correlations between multiple pairs of variables C. It shows hierarchical relationships in data D. It represents part-to-whole relationships effectively
+
+Q42. Which visualization technique is effective for showing the distribution of data points along with their density? A. Scatter plot B. Histogram C. Bar chart D. Line chart
+
+Q43. What is the primary purpose of using a parallel coordinates plot? A. To compare proportions of a whole B. To visualize the relationship between two variables C. To show trends over time D. To display relationships among multiple variables
+
+Q44. Which visualization type is suitable for visualizing the relationship between two categorical variables? A. Heat map B. Box plot C. Scatter plot D. Bar chart
+
+Q45. What does the term “dynamic visualization” refer to in data visualization? A. Updating visualizations automatically based on new data B. Using motion graphics to present data C. Using colors and shapes to encode data D. Creating interactive visualizations
+
+Q46. Which visualization technique is best for showing the distribution of data across different categories? A. Line chart B. Scatter plot C. Histogram D. Bar chart
+
+Q47. What is the primary advantage of using a violin plot over a box plot? A. It shows the mean and standard deviation of the data B. It displays the distribution and density of data points C. It emphasizes outliers in the dataset D. It compares multiple datasets side by side
+
+Q48. Which visualization technique is effective for displaying relationships between three variables simultaneously? A. Bubble chart B. Line chart C. Scatter plot matrix D. Bar chart
+
+Q49. What does the term “spatial visualization” refer to in data visualization? A. Visualizing geographic data and relationships B. Visualizing data that changes over time C. Comparing data across multiple categories D. Using color encoding to represent data
+
+Q50. Which visualization technique is used to represent hierarchical data as a flowchart with nodes and edges? A. Tree map B. Sankey diagram C. Sunburst chart D. Radar chart
+
